@@ -1,29 +1,33 @@
-# nombre-del-proyecto
+# Limbo
+Es un proyecto de memorial interactivo en torno a la memoria del golpe de Estado de 1973 en Chile. Situado en el Estadio nacional, buscamos crear generar refleexion y conversacion.
+
 Una línea que sintetiza qué es el proyecto y para quién: artefacto o interfaz \+ usuario \+ situación de uso. Máximo dos líneas.
 ![proyecto](./imagenes/proyecto.jpg)
 ## Acerca del proyecto
-- **Grupo XX**  
+- **Grupo III**  
 - Curso: Taller 4: Problema y concepto, DIS09221\_C07, 2026-2  
 - Docentes: Carolina Pino y Felipe Roa  
 - Ayudante: Santiago Gaete  
-- Tema asignado: tema  
-- Lugar asignado: lugar
+- Tema asignado: Seguridad y Deporte  
+- Lugar asignado: Estadio Nacional
 ### Integrantes
 | Nombre | GitHub | Rol |
 | :---- | :---- | :---- |
-| Nombre Apellido | [usuario-github](https://github.com/usuario-github) | investigación |
-| Nombre Apellido | [usuario-github](https://github.com/usuario-github) | código y electrónica |
-| Nombre Apellido | [usuario-github](https://github.com/usuario-github) | diseño gráfico |
-| Nombre Apellido | [usuario-github](https://github.com/usuario-github) | prototipo |
+| Skarlette Legal | [usuario-github](https://github.com/usuario-github) | investigación |
+| Valentina Alvarez | [usuario-github](https://github.com/usuario-github) | código y electrónica |
+| Bruno Jara | [usuario-github](https://github.com/usuario-github) | diseño gráfico |
+| Sebastian Mejías | [usuario-github](https://github.com/usuario-github) | prototipo |
 ### Entregables
 - [Video](https://youtube.com/)  
 - [Ficha tabloide](./entregables/ficha-tabloide.pdf)  
 - [Código](./entregables/codigo/)
 ## Concepto
-**Concepto aplicado**: el concepto que hila todo el proyecto y cómo se ve en sus decisiones.
+** Memoria **: el concepto que hila todo el proyecto y cómo se ve en sus decisiones.
 ### Descripción
+Es una proyeccion interactiva, que busca hacer participe al usuario y generar conciencia de los hechos ocurridos en 1973 especificameentee en el estadio nacional, entregar relatos e imagenes que viven en la historia y en eel lugar.
 Qué es el proyecto y qué experiencia propone.
 ### Implementación
+El usuario entrara en el espacio determinado para el proyecto, donde se encontrara laminas de las poses que estan disponibles, se vera el titulo "limbo" con la frase de "un pueblo sin memoria es un pueblo sin futuro", al ubicarse frente la camara se vera lo que la camara detecta, la persona se vera a si misma con los puntos que detecta mediapipe, leera las instrucciones y se toma una foto de la pose que haga el usuario, la imagen de su pose se veera al costado y se vera contrastada con una imagen del estadio nacional en 1973, mostrando la dualidad de la existencia de nosotros hora mismo y lo que paso en el lugar hace 50 años. Luego de la imagen contrastada se mostrará un relato de lo que se vivia, y finalmente se vera 
 Cómo se usa, paso a paso, desde que la persona lo ve hasta que se va.
 - **Input**: qué recibe.  
 - **Procesamiento**: qué decide.  
