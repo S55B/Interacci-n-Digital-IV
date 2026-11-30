@@ -263,3 +263,4 @@ Tomamos de este referente la reflexión sobre la importancia de los rituales y l
 ### Bibliografía
 
 - Han, B.-C. (2020). *La desaparición de los rituales: Una topología del presente*. Herder Editorial.
+- Bourdieu (1978). Deporte y Clase Social Pierre Bourdieu. 
