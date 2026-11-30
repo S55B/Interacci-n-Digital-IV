@@ -47,8 +47,15 @@ El proyecto está dirigido principalmente a personas que transitan por el Estadi
 
 
 ## Contexto y problema
-### Trabajo de campo
-Realizamos visitas al Estadio Nacional para observar sus espacios, recorridos y elementos que mantienen viva su memoria histórica. Durante el recorrido identificamos lugares asociados a la detención y represión, como túneles, sectores interiores y espacios de memoria. Observamos que el estadio actualmente funciona como un espacio de encuentro deportivo, cultural y recreativo, conviviendo con su pasado histórico. A partir de esta investigación, identificamos características espaciales como el encierro, la tensión, la espera y la vigilancia, que nos permitieron comprender la importancia de generar una experiencia que conecte a los visitantes con la historia del recinto.
+Realizamos visitas al Estadio Nacional con el propósito de observar sus espacios, recorridos y elementos que mantienen viva su memoria histórica. Durante estas visitas identificamos lugares asociados a la detención y represión durante la dictadura, como túneles, sectores interiores y espacios conmemorativos.
+
+En nuestra primera visita, realizada un día sábado, nos encontramos con un evento deportivo en el que participaban colegios privados. Observamos que los adolescentes y sus familias estaban principalmente enfocados en las actividades deportivas, mostrando poco interés por los espacios de memoria y los acontecimientos históricos del recinto. Esto nos permitió reflexionar sobre cómo el contexto social y las distintas perspectivas de los visitantes pueden influir en la manera en que se relacionan con la historia del lugar.
+
+También notamos un fuerte contraste entre las instalaciones deportivas y los sectores conmemorativos, ya que estos últimos presentaban señales de descuido y menor mantención. Sin embargo, sabemos que el estadio cuenta con recorridos enfocados en la memoria de la dictadura.
+
+Además, tuvimos la oportunidad de asistir a la Noche de Museos en el Estadio Nacional, instancia en la que personas que estuvieron detenidas en el recinto compartieron sus testimonios y experiencias durante su detención. Esta actividad nos permitió acercarnos de una manera más directa y humana a los acontecimientos ocurridos en el lugar, comprendiendo la importancia de preservar y transmitir estas memorias.
+
+A partir de esta investigación, identificamos características espaciales y sensaciones como el encierro, la tensión, la espera y la vigilancia, que nos permitieron comprender la importancia de generar una experiencia interactiva que conecte a los visitantes con la memoria histórica del recinto y contribuya a mantener vivos los relatos de quienes vivieron estos acontecimientos.
 
 ![trabajo de campo](./imagenes/campo.jpg)
 
