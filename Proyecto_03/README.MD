@@ -89,46 +89,56 @@ Componentes necesarios para el proyecto
  
 | Librería o programa | Versión | Para qué se usa |
 | :---- | :---- | :---- |
-| Python | 3.12 (recomendada) | Ejecutar el programa |
-| OpenCV (`opencv-contrib-python`) | por completar | Leer la cámara, procesar imágenes y mostrar la ventana |
-| MediaPipe (`mediapipe`) | por completar | Detectar los puntos del cuerpo |
-| NumPy (`numpy`) | por completar | Cálculos con imágenes y poses |
-| Pillow (`pillow`) | por completar | Dibujar los textos |
+| Python | 3.15.2 | Ejecutar el programa |
+| OpenCV (`opencv-contrib-python`) | 5.1.0.95 | Leer la cámara, procesar imágenes y mostrar la ventana |
+| MediaPipe (`mediapipe`) |  1.2.3| Detectar los puntos del cuerpo |
+| NumPy (`numpy`) | 2.5.5 | Cálculos con imágenes y poses |
+| Pillow (`pillow`) |  13.0.0 | Dibujar los textos |
 | Librería estándar de Python (`argparse`, `winsound`, `wave`, entre otras) | incluida con Python | Opciones de ejecución, sonido y utilidades |
  
 ### Diagrama de flujo
-```mermaid
-flowchart TD
-    A([Inicio]) --> B[Preparar el sistema]
-    B --> C{¿Hay interacción?}
-    C -- Sí --> D[Responder]
-    C -- No --> E[Esperar]
-    D --> C
-    E --> C
-```
-&nbsp;
+
 ### Explicación del código
-Elegir los 3 bloques más importantes. No pegar el código completo.
-<!-- junto a las comillas, cambiar txt por el lenguaje: cpp, python, js, etc. -->
-&nbsp;
-#### Bloque 1
-```txt
-fragmento de código
+
+#### Bloque 1: Buscar la foto más parecida
+```python
+d = pose_distances(st.smooth, st.svis, db["norm"], db["vis"])
+...
+best = int(np.argmin(d))
 ```
 &nbsp;
-Qué hace y por qué está hecho así.
-#### Bloque 2
-```txt
-fragmento de código
+
+**Qué hace:** compara la pose de la persona con las poses del archivo y calcula una distancia para cada foto. La menor distancia indica la más parecida entre las disponibles.
+
+**Por qué está hecho así:** se comparan puntos del cuerpo y no los píxeles de las imágenes, para centrarse en la postura más que en la ropa o el fondo. La pose se suaviza entre fotogramas para reducir saltos, y las fotos recientes se descartan para evitar repeticiones.
+
+#### Bloque 2: Decidir si la pose es clara
+```python
+visible = min(vis[11], vis[12]) >= VIS_CLARA and float(np.mean(vis[[13, 14, 15, 16]])) >= VIS_CLARA
+parecida = st.dist is not None and st.dist <= limite
+constante = st.cur is not None and now - st.cur_since >= 0.8
+return bool(visible and movimiento <= STEADY_MAX and parecida and constante)
 ```
 &nbsp;
-Qué hace y por qué está hecho así.
-#### Bloque 3
-```txt
-fragmento de código
+
+**Qué hace:** revisa que se vean los hombros y brazos, que la persona esté quieta, que su pose se parezca a una foto y que la coincidencia se mantenga.
+
+**Por qué está hecho así:** evita capturar a alguien que solo va pasando o todavía se está moviendo. Si pasan 25 segundos, deja de exigir un parecido mínimo para que la persona no quede esperando por eso.
+
+#### Bloque 3: Responder a la persona
+```python
+ss.preparar_foto(idx)
+ss.snapshot = ss.live.copy() if ss.live is not None else np.zeros((ss.H, ss.W, 3), np.uint8)
+ss.flash = 1.0
+ss.play(ss.sound_path)
+ir(ss, "foto", now)
 ```
 &nbsp;
-Qué hace y por qué está hecho así.
+
+**Qué hace:** prepara la fotografía elegida, guarda la imagen de la persona, activa el destello rojo, hace sonar el obturador y pasa a la etapa de la foto.
+
+**Por qué está hecho así:** el destello y el sonido le indican a la persona que su pose fue capturada. Guardar su imagen permite mostrarla junto a la fotografía y compararlas.
+
 ## Proceso
 ### Etapa inicial
 Primeras ideas, lo que se descartó y por qué.
