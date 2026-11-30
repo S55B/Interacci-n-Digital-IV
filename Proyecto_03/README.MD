@@ -96,7 +96,7 @@ Componentes necesarios para el proyecto
 | Pillow (`pillow`) |  13.0.0 | Dibujar los textos |
 | Librería estándar de Python (`argparse`, `winsound`, `wave`, entre otras) | incluida con Python | Opciones de ejecución, sonido y utilidades |
  
-### Diagrama de flujo
+### Diagrama de flujo!!!
 
 ### Explicación del código
 
@@ -107,9 +107,7 @@ d = pose_distances(st.smooth, st.svis, db["norm"], db["vis"])
 best = int(np.argmin(d))
 ```
 &nbsp;
-
 **Qué hace:** compara la pose de la persona con las poses del archivo y calcula una distancia para cada foto. La menor distancia indica la más parecida entre las disponibles.
-
 **Por qué está hecho así:** se comparan puntos del cuerpo y no los píxeles de las imágenes, para centrarse en la postura más que en la ropa o el fondo. La pose se suaviza entre fotogramas para reducir saltos, y las fotos recientes se descartan para evitar repeticiones.
 
 #### Bloque 2: Decidir si la pose es clara
@@ -120,7 +118,6 @@ constante = st.cur is not None and now - st.cur_since >= 0.8
 return bool(visible and movimiento <= STEADY_MAX and parecida and constante)
 ```
 &nbsp;
-
 **Qué hace:** revisa que se vean los hombros y brazos, que la persona esté quieta, que su pose se parezca a una foto y que la coincidencia se mantenga.
 
 **Por qué está hecho así:** evita capturar a alguien que solo va pasando o todavía se está moviendo. Si pasan 25 segundos, deja de exigir un parecido mínimo para que la persona no quede esperando por eso.
@@ -134,43 +131,88 @@ ss.play(ss.sound_path)
 ir(ss, "foto", now)
 ```
 &nbsp;
-
 **Qué hace:** prepara la fotografía elegida, guarda la imagen de la persona, activa el destello rojo, hace sonar el obturador y pasa a la etapa de la foto.
 
 **Por qué está hecho así:** el destello y el sonido le indican a la persona que su pose fue capturada. Guardar su imagen permite mostrarla junto a la fotografía y compararlas.
 
 ## Proceso
+
 ### Etapa inicial
-Primeras ideas, lo que se descartó y por qué.
-### Imágenes
-|  |  |  |
-| :---- | :---- | :---- |
-| ![proceso](./imagenes/proceso00.jpg) | ![proceso](./imagenes/proceso01.jpg) | ![proceso](./imagenes/proceso02.jpg) |
-| ![proceso](./imagenes/proceso03.jpg) | ![proceso](./imagenes/proceso04.jpg) | ![proceso](./imagenes/proceso05.jpg) |
+
+En un comienzo, pensamos en desarrollar un proyecto interactivo dirigido a las personas que transitan frecuentemente por el Estadio Nacional, como patinadoras, nadadoras y otros usuarios del recinto. Nuestro concepto inicial eran las agrupaciones, entendiendo el estadio como un espacio donde las personas pueden encontrarse, compartir intereses y demostrar que forman parte de una comunidad.
+
+Sin embargo, a medida que avanzamos en nuestra investigación, comenzamos a profundizar en la memoria histórica del lugar, sus acontecimientos y la manera en que estos conviven con la realidad actual. A partir de nuestras visitas, observamos que los espacios conmemorativos no son frecuentados habitualmente por los usuarios del estadio y que algunos de ellos se encuentran descuidados, sucios o en estado de abandono.
+Esto nos llevó a cuestionar la relación que existe entre las personas y la memoria histórica del recinto. Consideramos importante visibilizar estos espacios, ya que representan acontecimientos fundamentales de nuestra historia. Para nosotras, mantener viva la memoria es también una forma de generar conciencia sobre los hechos ocurridos, reconocer a quienes fueron afectados y evitar que situaciones similares vuelvan a repetirse.
+
 ## Resultado
-Qué logramos y cómo responde al problema y al concepto.
-|  |  |
-| :---- | :---- |
-| ![vista general](./imagenes/resultado00.jpg) | ![detalle](./imagenes/resultado01.jpg) |
-| ![en uso](./imagenes/resultado02.jpg) | ![montaje](./imagenes/resultado03.jpg) |
+
+Logramos desarrollar un primer prototipo interactivo que nos permitió explorar las posibilidades de interacción entre las personas y el proyecto. Aunque inicialmente mantuvimos la idea de trabajar con las agrupaciones y la comunidad deportiva, posteriormente decidimos enfocar nuestra propuesta en la memoria histórica del Estadio Nacional.
+A partir de este cambio, trasladamos la experiencia a un formato digital e interactivo, utilizando recursos tecnológicos para establecer una conexión entre el presente y los acontecimientos históricos del lugar. De esta manera, buscamos generar un encuentro entre los usuarios y los relatos de memoria, invitándolos a reconocer y reflexionar sobre una parte de la historia que muchas veces permanece invisibilizada.
+
 ## Conclusiones
+
 ### Distancia entre premisa y resultado
-En qué se parece y en qué se aleja el resultado de lo que planteamos al inicio.
+
+Aunque el resultado final se aleja de nuestra propuesta inicial, ambos planteamientos mantienen un elemento en común: la comunidad. Sin embargo, dejamos de abordarla desde el ámbito deportivo para enfocarnos en una comunidad construida a partir de la memoria histórica y las experiencias compartidas.
+El proyecto evolucionó hacia una reflexión sobre lo ocurrido en el Estadio Nacional durante la dictadura de 1973, cuando este espacio fue utilizado como centro de detención y tortura. Buscamos acercarnos a las experiencias de quienes vivieron ese periodo, marcado por el miedo, la incertidumbre y las constantes vulneraciones a los derechos humanos.
+De esta manera, el proyecto pasó de buscar una interacción entre las personas que comparten un espacio a generar una conexión entre quienes lo habitan actualmente y la memoria de quienes vivieron estos acontecimientos.
+
 ### Cosas no conseguidas
-Qué no se logró y por qué.
+
+Uno de los aspectos que no logramos resolver completamente fue la correspondencia entre las poses detectadas y las imágenes proyectadas. Si bien conseguimos desarrollar la interacción y el reconocimiento corporal, todavía existen diferencias entre las posiciones del cuerpo y la respuesta visual del sistema.
+
 ### Descubrimientos al trabajar
-Qué aprendimos y qué haríamos a continuación.
+
+Durante el desarrollo del proyecto aprendimos a trabajar con nuevas herramientas y lenguajes de programación, especialmente Python, ya que anteriormente habíamos trabajado principalmente con JavaScript. También profundizamos en el uso de MediaPipe para la detección de puntos corporales y faciales, además de explorar las posibilidades de la proyección como medio de interacción.
+Este proceso nos permitió descubrir nuevas formas de relacionar el cuerpo, la tecnología y la memoria histórica. Nos gustaría seguir profundizando en estas herramientas, especialmente para mejorar la precisión de la interacción y ampliar las posibilidades del proyecto.
+A futuro, nos gustaría llevar esta propuesta a otros espacios de memoria histórica, permitiendo que más personas puedan encontrarse con archivos, testimonios y relatos del pasado a través de experiencias interactivas. Creemos que la tecnología puede convertirse en una herramienta para acercar la memoria a las nuevas generaciones y mantener presentes historias que no deben ser olvidadas.
+
 ## Uso de IA
 Declarar todo uso de IA. El grupo debe poder explicar cada línea del código que entrega.
 | IA | Licencia | Problema a resolver | Qué usamos o descartamos |
 | :---- | :---- | :---- | :---- |
 | nombre | gratuita / pagada | ... | ... |
+
 ### Prompts utilizados
 #### Prompt 1
-> acá va el prompt
-### Código entregado por IA
+> Necesito desarrollar un proyecto que utilice MediaPipe para detectar los rostros de las personas. La propuesta consiste en identificar un rostro y mostrar una imagen o video de una persona que tenga características físicas similares y que haya vivido el golpe de Estado de 1973 en Chile.
+
+Nuestro proyecto está situado en el Estadio Nacional, pero también nos gustaría ampliar su alcance para incorporar a más víctimas de este periodo histórico. Buscamos desarrollar una experiencia interactiva que permita que las personas que transitan por el recinto tomen mayor conciencia sobre su historia y sobre los acontecimientos que ocurrieron en este lugar.
+
+Para comenzar, necesito desarrollar la programación que permita detectar los rostros y organizar una base de datos de manera estructurada. La idea es que el sistema pueda analizar las características faciales de la persona escaneada y encontrar similitudes con los rostros registrados en nuestra base de datos, para luego mostrar el contenido histórico correspondiente.
+
+Habíamos pensado en organizar la base de datos según rangos de edad, aunque todavía no sabemos cuál sería la metodología más adecuada para realizar esta clasificación y encontrar similitudes entre los rostros.
+
+Como sería mi primer proyecto utilizando MediaPipe y herramientas de reconocimiento facial, necesito orientación para desarrollar el sistema desde cero, tanto en la programación de la detección facial como en la organización de la base de datos y el funcionamiento de la interacción.
+### Voy a armar la base del proyecto: detección con MediaPipe, base de datos ordenada y búsqueda de parecidos.
+
+Te dejé el proyecto base con detección de rostro, base de datos ordenada y búsqueda de parecidos. No pude ejecutarlo aquí porque no tengo acceso para instalar MediaPipe, así que pruébalo en tu equipo y cuéntame si aparece algún error.
+
+Cómo está armado
+
+victims.json es la base de datos. Cada persona tiene id, nombre, edad, relato, foto, video opcional, fuente y un campo autorizacion. Para sumar más víctimas basta agregar un bloque.
+enroll.py procesa las fotos y genera los descriptores faciales. Avisa si una foto no tiene rostro o está muy girada.
+app.py abre la cámara, detecta el rostro, promedia unos 20 fotogramas frontales para mayor estabilidad y busca a la persona con rasgos más parecidos. Luego muestra su foto o video con el relato.
+common.py tiene la detección con MediaPipe FaceMesh y el descriptor, que normaliza los 468 puntos del rostro por posición, inclinación y tamaño.
+
+Sobre tus dudas técnicas
+
+MediaPipe no "reconoce" personas. Detecta el rostro y entrega puntos de referencia, que alcanzan para un "rasgos parecidos" de carácter artístico. Si después quieres más precisión, se mantiene MediaPipe para detectar y se cambia solo la función descriptor() por un modelo de embeddings como InsightFace o ArcFace.
+Edad: MediaPipe no la estima, y estimarla en el visitante es poco confiable. Lo que hice fue agrupar a cada víctima por la edad que tenía (joven, adulto, mayor) y dejar un filtro opcional con la tecla A. Con pocas personas en la base, conviene buscar en todas.
+Calidad de la base: mientras más fotos frontales y con buena luz tengas, mejores serán los parecidos. Con menos de unas 20 personas, el resultado será aproximado.
+
+Privacidad y ética
+
+Como es un espacio público, el rostro del visitante no se guarda: solo vive en memoria durante el escaneo. Conviene avisarlo en un cartel junto a la instalación.
+Usa las imágenes solo con autorización de familiares o instituciones (por ejemplo el Museo de la Memoria). enroll.py omite a quien no tenga autorizacion: true.
+Cuida el lenguaje: "rasgos parecidos" funciona mejor que "eres igual a…", para que no se perciba como un juego.
+
+Los tres registros de victims.json son marcadores de posición que debes reemplazar por los reales. Los pasos de instalación y uso están en el README.md.
+
+¿Quieres que el siguiente paso sea mostrar las 3 coincidencias más cercanas, o armar la pantalla de inicio con información sobre el memorial?
 - [archivo](./entregables/codigo/): qué líneas o funciones entregó la IA y qué les modificamos.
 ## Referentes y bibliografía
+
 ### Referentes
 #### Nombre del referente
 Apellido, N. (año). *Título de la obra o proyecto*. Medio, lugar. [https\://enlace.cl](https://enlace.cl)
