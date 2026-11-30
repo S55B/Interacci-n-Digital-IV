@@ -168,10 +168,11 @@ Este proceso nos permitió descubrir nuevas formas de relacionar el cuerpo, la t
 A futuro, nos gustaría llevar esta propuesta a otros espacios de memoria histórica, permitiendo que más personas puedan encontrarse con archivos, testimonios y relatos del pasado a través de experiencias interactivas. Creemos que la tecnología puede convertirse en una herramienta para acercar la memoria a las nuevas generaciones y mantener presentes historias que no deben ser olvidadas.
 
 ## Uso de IA
-Declarar todo uso de IA. El grupo debe poder explicar cada línea del código que entrega.
+Se declara el uso de herramientas de inteligencia artificial durante el desarrollo del proyecto. El grupo debe comprender y poder explicar cada línea del código utilizado.
+
 | IA | Licencia | Problema a resolver | Qué usamos o descartamos |
-| :---- | :---- | :---- | :---- |
-| nombre | gratuita / pagada | ... | ... |
+| :--- | :--- | :--- | :--- |
+| Claude | Gratuita | Resolver dudas sobre la creación y programación del proyecto en Python. | Utilizamos Claude como apoyo para desarrollar y comprender el código. Descartamos algunas sugerencias y formatos que no se ajustaban a las necesidades del proyecto. |
 
 ### Prompts utilizados
 #### Prompt 1
@@ -212,11 +213,16 @@ Los tres registros de victims.json son marcadores de posición que debes reempla
 ¿Quieres que el siguiente paso sea mostrar las 3 coincidencias más cercanas, o armar la pantalla de inicio con información sobre el memorial?
 - [archivo](./entregables/codigo/): qué líneas o funciones entregó la IA y qué les modificamos.
 ## Referentes y bibliografía
-
 ### Referentes
-#### Nombre del referente
-Apellido, N. (año). *Título de la obra o proyecto*. Medio, lugar. [https\://enlace.cl](https://enlace.cl)
-Qué tomamos de este referente y en qué nos diferenciamos.
+
+#### Byung-Chul Han – La desaparición de los rituales (2020)
+
+Han, B.-C. (2020). *La desaparición de los rituales: Una topología del presente*. Herder Editorial, Barcelona. [https://herdereditorial.com/la-desaparicion-de-los-rituales-9788425444005](https://herdereditorial.com/la-desaparicion-de-los-rituales-9788425444005)
+
+Tomamos de este referente la reflexión sobre la importancia de los rituales y la memoria colectiva como elementos que construyen identidad y mantienen unidos a los grupos sociales. Lo relacionamos con nuestro proyecto porque buscamos generar una experiencia interactiva que permita recordar y visibilizar a las víctimas de la dictadura chilena. Nos diferenciamos al llevar esta reflexión al espacio público mediante el uso de tecnología, detección facial y contenido audiovisual, transformando el recuerdo en una experiencia participativa.
+
 ![referente](./imagenes/referente.png)
+
 ### Bibliografía
-- Apellido, N. (año). *Título del texto*. Editorial.
+
+- Han, B.-C. (2020). *La desaparición de los rituales: Una topología del presente*. Herder Editorial.
