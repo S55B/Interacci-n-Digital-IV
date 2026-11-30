@@ -229,8 +229,28 @@ Los tres registros de victims.json son marcadores de posición que debes reempla
 
 ¿Quieres que el siguiente paso sea mostrar las 3 coincidencias más cercanas, o armar la pantalla de inicio con información sobre el memorial?
 - [archivo](./entregables/codigo/): qué líneas o funciones entregó la IA y qué les modificamos.
+
+
 ## Referentes y bibliografía
 ### Referentes
+
+#### Gestos no codificados: políticas corporales en un mundo hipercodificado
+
+Fundación Palo Alto (2025). *Gestos no codificados: políticas corporales en un mundo hipercodificado*. Edificio Escoleta, Palo Alto. Propuesta temática de Albert Fuster Martí y desarrollo a cargo de Domestic Data Streamers.
+
+Tomamos este referente por su manera de relacionar el cuerpo y los gestos con imágenes y registros del pasado. Nos interesa cómo utiliza la interacción corporal para generar una conexión entre las personas y los archivos históricos. Nos diferenciamos al enfocar esta relación en la memoria de las víctimas de la dictadura militar en Chile, específicamente en el contexto del Estadio Nacional.
+
+#### Archivo fotográfico de Poblenou
+
+Domestic Data Streamers (2025). *Prueba de estudio con el archivo fotográfico de Poblenou*. Marzo de 2025.
+
+Tomamos como referencia la comparación entre posturas corporales actuales y fotografías históricas, utilizando el reconocimiento de puntos del cuerpo para identificar similitudes entre ambas imágenes. Esta metodología inspira nuestra propuesta de utilizar MediaPipe para relacionar los movimientos de los visitantes con registros fotográficos de personas que vivieron la represión durante la dictadura en Chile.
+
+#### Instalación interactiva de reconocimiento corporal
+
+Referencia visual de un sistema de proyección interactiva mediante cámara, proyector y reconocimiento de movimientos corporales.
+
+Nos interesa la manera en que el cuerpo funciona como interfaz, permitiendo que los movimientos de una persona modifiquen o activen una proyección. Incorporamos esta lógica para que los visitantes puedan interactuar con imágenes históricas mediante sus propias posturas.
 
 #### Byung-Chul Han – La desaparición de los rituales (2020)
 
