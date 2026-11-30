@@ -40,18 +40,28 @@ Cómo se usa, paso a paso, desde que la persona lo ve hasta que se va.
  código: play_sound(), componer() y cv2.imshow()
 
 ### Fundamentación
-Qué nos motivó y por qué es relevante.
+Nos motiva la necesidad de mantener viva la memoria histórica del golpe de Estado de 1973 en Chile, especialmente los acontecimientos ocurridos en el Estadio Nacional, espacio que fue utilizado como centro de detención y represión. Buscamos generar una conexión entre el pasado y el presente mediante una experiencia interactiva que permita a las personas acercarse a las historias de quienes vivieron este periodo. A través del reconocimiento corporal, queremos transformar el acto de recordar en una experiencia participativa, promoviendo la reflexión, la empatía y la memoria colectiva.
 
 ### Persona Usuaria Objetivo
-Quién lo usa y en qué situación.
+El proyecto está dirigido principalmente a personas que transitan por el Estadio Nacional, como visitantes, asistentes a eventos deportivos, conciertos y actividades culturales. También está pensado para jóvenes y adultos interesados en conocer la historia del lugar. La experiencia busca captar la atención de quienes circulan por el recinto, invitándolos a detenerse, interactuar y descubrir las historias de las personas que fueron víctimas de la represión durante la dictadura.
+
+
 ## Contexto y problema
 ### Trabajo de campo
-Cuándo fuimos al lugar asignado, qué observamos, con quiénes hablamos y qué encontramos.
+Realizamos visitas al Estadio Nacional para observar sus espacios, recorridos y elementos que mantienen viva su memoria histórica. Durante el recorrido identificamos lugares asociados a la detención y represión, como túneles, sectores interiores y espacios de memoria. Observamos que el estadio actualmente funciona como un espacio de encuentro deportivo, cultural y recreativo, conviviendo con su pasado histórico. A partir de esta investigación, identificamos características espaciales como el encierro, la tensión, la espera y la vigilancia, que nos permitieron comprender la importancia de generar una experiencia que conecte a los visitantes con la historia del recinto.
+
 ![trabajo de campo](./imagenes/campo.jpg)
+
 ### Problema u oportunidad
-Problemática identificada en un párrafo: qué pasa, dónde, a quién afecta y qué evidencia lo demuestra.
+El Estadio Nacional es un espacio que reúne dos realidades: su uso actual como recinto deportivo y cultural, y su pasado como centro de detención y represión durante la dictadura militar de 1973. Esta dualidad representa una oportunidad para acercar la memoria histórica a las personas que transitan por el lugar, ya que muchas veces su historia puede pasar desapercibida frente a las actividades cotidianas. Frente a esto, proponemos utilizar la tecnología interactiva y el reconocimiento corporal para generar un vínculo entre los visitantes y las experiencias de quienes vivieron este periodo, transformando un espacio de tránsito en un lugar de encuentro, memoria y reflexión.
+
 ### Objetivos
-Qué busca lograr el proyecto, en uno a tres puntos.
+1. **Preservar la memoria histórica:** Dar visibilidad a las historias de las víctimas de la dictadura militar, especialmente de quienes estuvieron detenidos en el Estadio Nacional.
+
+2. **Generar una experiencia interactiva:** Utilizar MediaPipe y el reconocimiento corporal para relacionar las posturas de los visitantes con registros fotográficos históricos, mostrando imágenes y relatos asociados.
+
+3. **Promover la reflexión colectiva:** Transformar un espacio cotidiano de tránsito en una experiencia participativa que fomente la empatía, el diálogo y la valoración de la memoria histórica.
+
 ### Objetivos de Desarrollo Sostenible
 - [**ODS 4: Educación de calidad Promueve el aprendizaje y la reflexión sobre la memoria histórica.**](https://globalgoals.org/goals/4-quality-education/). Nuestro proyecto promueve el aprendizaje y la reflexión sobre la memoria histórica fuera de la sala de clases y de un metodo común. La personas que participan de este proyecto no solo mira un archivo histórico, usan su cuerpo para acceder a la historia. Al hacer una pose, el programa le devuelve una fotografía parecida, con su relato.
 
