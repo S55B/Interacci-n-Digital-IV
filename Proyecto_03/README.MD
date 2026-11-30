@@ -2,7 +2,8 @@
 Es un proyecto de memorial interactivo en torno a la memoria del golpe de Estado de 1973 en Chile. Situado en el Estadio nacional, buscamos crear generar refleexion y conversacion.
 
 Una línea que sintetiza qué es el proyecto y para quién: artefacto o interfaz \+ usuario \+ situación de uso. Máximo dos líneas.
-![proyecto](./imagenes/proyecto.jpg)
+![proyecto](imagenes/LIMBO1.png)
+
 ## Acerca del proyecto
 - **Grupo III**  
 - Curso: Taller 4: Problema y concepto, DIS09221\_C07, 2026-2  
