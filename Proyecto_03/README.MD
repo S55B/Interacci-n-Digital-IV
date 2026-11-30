@@ -25,7 +25,7 @@ Una línea que sintetiza qué es el proyecto y para quién: artefacto o interfaz
 - [Código](./entregables/codigo/)
 
 ## Concepto
-** Memoria **: el concepto que hila todo el proyecto y cómo se ve en sus decisiones.
+**Memoria y contraste**
 ### Descripción
 Es una proyeccion interactiva, que busca hacer participe al usuario y generar conciencia de los hechos ocurridos en 1973 especificameentee en el estadio nacional, entregar relatos e imagenes que viven en la historia y en eel lugar.
 Qué es el proyecto y qué experiencia propone.
@@ -38,8 +38,10 @@ Cómo se usa, paso a paso, desde que la persona lo ve hasta que se va.
  código: update_match(), pose_clara() y avanzar()
 - **Output**: Suena el obturador, aparece un destello rojo (como una fotografía) y se proyecta la foto elegida con su esqueleto marcado, junto a la imagen de la persona. Después se muestran el relato junto a su titulo y luego el titulo del proyecto.
  código: play_sound(), componer() y cv2.imshow()
+
 ### Fundamentación
 Qué nos motivó y por qué es relevante.
+
 ### Persona Usuaria Objetivo
 Quién lo usa y en qué situación.
 ## Contexto y problema
@@ -51,34 +53,49 @@ Problemática identificada en un párrafo: qué pasa, dónde, a quién afecta y 
 ### Objetivos
 Qué busca lograr el proyecto, en uno a tres puntos.
 ### Objetivos de Desarrollo Sostenible
-- [**ODS X: nombre**](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/). Relación con el proyecto.  
-- [**ODS X: nombre**](https://www.un.org/sustainabledevelopment/es/sustainable-development-goals/). Relación con el proyecto.
+- [**ODS 4: Educación de calidad Promueve el aprendizaje y la reflexión sobre la memoria histórica.**](https://globalgoals.org/goals/4-quality-education/). Nuestro proyecto promueve el aprendizaje y la reflexión sobre la memoria histórica fuera de la sala de clases y de un metodo común. La personas que participan de este proyecto no solo mira un archivo histórico, usan su cuerpo para acceder a la historia. Al hacer una pose, el programa le devuelve una fotografía parecida, con su relato.
+
+- [**ODS 16: Paz, justicia e instituciones sólidas. Contribuye a mantener viva la memoria y los derechos humanos.**](https://globalgoals.org/goals/16-peace-justice-and-strong-institutions/). Limbo contribuye a mantener viva la memoria al hacer que las fotografías de un archivo vuelvan a ser vistas. La persona activa la imagen con su cuerpo, conoce su relato y puede reflexionar sobre los derechos humanos.
+
 ## Sistema
-### Esquema general
+### Esquema general !!!
 Actores, componentes y relaciones, igual que en la ficha tabloide.
 ![esquema general](./imagenes/esquema-general.png)
-### Esquema electrónico (si aplica)
-![esquema electrónico](./imagenes/esquema-electronico.png)
-### Bill of materials
-Incluir también los materiales de fabricación y los equipos, como computador, cámara o proyector.
+
+## Bill of materials
+Componentes necesarios para el proyecto
+ 
 | Componente | Valor o modelo | Cantidad | Precio unitario | Subtotal | Link de compra |
 | :---- | :---- | :---: | ----: | ----: | :---- |
-| ESP32 | modelo | 1 | \$0 | \$0 | https\:// |
-| Componente | modelo | 1 | \$0 | \$0 | https\:// |
-| Componente | modelo | 1 | \$0 | \$0 | https\:// |
-| **Total** |  |  |  | **\$0** |  |
+| Computador con Python | - | 1 | desde $669.990 | $669.990 | [HP Chile](https://www.hp.com/cl-es/shop/notebook-hp-omnibook-3-ai-15-fn0053la-cu9s3la.html) |
+| Proyector láser |Epson Powerlite E24 3lcd Xga | 1 | $0 | $0 | [Protecno](https://www.protecno.cl/proyectores/proyector-viewsonic-lsd500hd/) |
+| Cámara web | Linkon Full HD 1080p USB | 1 | $16.990 | $16.990 | [Falabella](https://www.falabella.com/falabella-cl/product/116003320/Webcam-Camara-Web-FullHD-1080p-USB-Microfono/116003321) |
+| Cable HDMI | 1.5 metros | 1 | $5.990 | $5.990 | [CasaRoyal] (https://www.casaroyal.cl/ugreen-cable-hdmi-2-0-4k-60hz-m-m-2m-blindado-negro--hd119/p?idsku=111314&srsltid=AYCX9vJm2dZj-LYyEDFNzoFUQGiiqNuXVfYTm1dScS2_BL-qKlqwlrEPTus) |
+| Papel para pictogramas | Pliego hilado 110 × 77 cm, 106 g | 3 | $300 | $900 | [Arquipunto](https://arquipunto.cl/shop/plbb11077106-pliego-papel-hilado-6-110x77cm-106-gr-667) |
+| Tinta china | Artel negra, 20 ml | 1 | $4.990 | $4.990 | [Artel](https://www.artel.cl/products/blister-tinta-china-negra-20ml-artel) |
+| Madera | Listón de pino seco cepillado 2×2, 3,2 m | 1 | $2.651 | $2.651 | [Sodimac](https://www.sodimac.cl/sodimac-cl/b/liston-2x2) |
+| **Total estimado** | | | | **$701.511** | |
+
 ## Software
+ 
 ### Qué corre dónde
-Dejar solo las filas que correspondan.
+ 
 | Parte | Dónde corre | Lenguaje o herramienta | Archivo |
 | :---- | :---- | :---- | :---- |
-| Sensores y actuadores | ESP32 | Arduino (C++) | [proyecto.ino](./entregables/codigo/proyecto/proyecto.ino) |
-| Reconocimiento de imagen | computador | Python | [main.py](./entregables/codigo/main.py) |
-| Interfaz | navegador | HTML, CSS, JS | [index.html](./entregables/codigo/index.html) |
+| Reconocimiento de pose | computador | Python | [pose_common.py](./entregables/codigo/pose_common.py) |
+| Programa principal e interfaz proyectada | computador | Python, OpenCV | [pose_app_limbo.py](./entregables/codigo/pose_app_limbo.py) |
+ 
 ### Dependencias
+ 
 | Librería o programa | Versión | Para qué se usa |
 | :---- | :---- | :---- |
-| ... | ... | ... |
+| Python | 3.12 (recomendada) | Ejecutar el programa |
+| OpenCV (`opencv-contrib-python`) | por completar | Leer la cámara, procesar imágenes y mostrar la ventana |
+| MediaPipe (`mediapipe`) | por completar | Detectar los puntos del cuerpo |
+| NumPy (`numpy`) | por completar | Cálculos con imágenes y poses |
+| Pillow (`pillow`) | por completar | Dibujar los textos |
+| Librería estándar de Python (`argparse`, `winsound`, `wave`, entre otras) | incluida con Python | Opciones de ejecución, sonido y utilidades |
+ 
 ### Diagrama de flujo
 ```mermaid
 flowchart TD
