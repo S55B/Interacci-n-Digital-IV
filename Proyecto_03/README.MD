@@ -1,5 +1,5 @@
 # Limbo
-Es un proyecto de memorial interactivo en torno a la memoria del golpe de Estado de 1973 en Chile. Situado en el Estadio nacional, buscamos crear generar refleexion y conversacion.
+Es un proyecto de memorial interactivo en torno a la memoria del golpe de Estado de 1973 en Chile. Situado en el Estadio nacional-
 
 Una línea que sintetiza qué es el proyecto y para quién: artefacto o interfaz \+ usuario \+ situación de uso. Máximo dos líneas.
 ![proyecto](imagenes/LIMBO1.png)
@@ -91,6 +91,7 @@ Componentes necesarios para el proyecto
 | Papel para pictogramas | Pliego hilado 110 × 77 cm, 106 g | 3 | $300 | $900 | [Arquipunto](https://arquipunto.cl/shop/plbb11077106-pliego-papel-hilado-6-110x77cm-106-gr-667) |
 | Tinta china | Artel negra, 20 ml | 1 | $4.990 | $4.990 | [Artel](https://www.artel.cl/products/blister-tinta-china-negra-20ml-artel) |
 | Madera | Listón de pino seco cepillado 2×2, 3,2 m | 1 | $2.651 | $2.651 | [Sodimac](https://www.sodimac.cl/sodimac-cl/b/liston-2x2) |
+| Hilo de pescar | Monofilamento poseidon 100 metros| 1 | $1990 | $1990 | [DAGOWAY](https://dagoway.cl/collections/poseydon/products/hilo-de-pescar-100-metros-0-30-mm) |
 | **Total estimado** | | | | **$701.511** | |
 
 ## Software
