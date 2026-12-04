@@ -166,6 +166,13 @@ Esto nos llevó a cuestionar la relación que existe entre las personas y la mem
 
 Logramos desarrollar un primer prototipo interactivo que nos permitió explorar las posibilidades de interacción entre las personas y el proyecto. Aunque inicialmente mantuvimos la idea de trabajar con las agrupaciones y la comunidad deportiva, posteriormente decidimos enfocar nuestra propuesta en la memoria histórica del Estadio Nacional.
 A partir de este cambio, trasladamos la experiencia a un formato digital e interactivo, utilizando recursos tecnológicos para establecer una conexión entre el presente y los acontecimientos históricos del lugar. De esta manera, buscamos generar un encuentro entre los usuarios y los relatos de memoria, invitándolos a reconocer y reflexionar sobre una parte de la historia que muchas veces permanece invisibilizada.
+### Registro fotográfico del proyecto
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/skarlettelegal/Interacci-n-Digital-IV/main/Proyecto_03/IMG_5123.jpeg" width="48%">
+  <img src="https://raw.githubusercontent.com/skarlettelegal/Interacci-n-Digital-IV/main/Proyecto_03/IMG_5125.jpeg" width="48%">
+  <img src="https://raw.githubusercontent.com/skarlettelegal/Interacci-n-Digital-IV/main/Proyecto_03/IMG_5128.jpeg" width="80%">
+</p>
 
 ## Conclusiones
 
